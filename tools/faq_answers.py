@@ -88,7 +88,11 @@ def main():
     today = dt.date.today()
     if "--no-date" not in sys.argv:
       s = re.sub(r'("dateModified":\s*")[0-9-]{10}(")', rf"\g<1>{today.isoformat()}\g<2>", s)
-      s = re.sub(r"(Updated )[A-Z][a-z]+ \d{1,2}, \d{4}", lambda m: m.group(1) + f"{today:%B} {today.day}, {today.year}", s, count=1)
+      shown = f"{today:%B} {today.day}, {today.year}"
+      s, n = re.subn(r'(Updated <time datetime=")[0-9-]{10}(">)[A-Z][a-z]+ \d{1,2}, \d{4}(</time>)',
+                     lambda m: m.group(1) + today.isoformat() + m.group(2) + shown + m.group(3), s, count=1)
+      if not n:
+          s = re.sub(r"(Updated )[A-Z][a-z]+ \d{1,2}, \d{4}", lambda m: m.group(1) + shown, s, count=1)
     for b in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
         json.loads(b.group(1))
     print(f"{page}: {len(edits.get('replace', []))} answers rewritten, {len(edits.get('add', []))} added, {len(qa)} FAQ questions now")
