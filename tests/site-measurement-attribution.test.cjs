@@ -160,7 +160,8 @@ test('no consent means no stored reads, campaign persistence or analytics; conse
   const next = page(base + 'contact.html', { consent: false, referrer: base + projects[1].path });
   assert(!next.window.OnPointMeasurement.leadContext().includes('; campaign:'));
   p.setConsent(true);
-  assert.equal(p.scripts.length, 1);
+  // one Google tag + one Microsoft Clarity tag (Clarity added 2026-11-27, same Statistics consent)
+  assert.deepEqual(p.scripts.map(s => s.src.split('/')[2]), ['www.googletagmanager.com', 'www.clarity.ms']);
   assert.equal(p.events('page_view')[0][2].entry_campaign, projects[1].campaign);
 });
 test('withdrawing consent drops restored campaign and does not revive it on regrant', () => {
@@ -175,7 +176,9 @@ test('withdrawing consent drops restored campaign and does not revive it on regr
   assert.equal(p.window.OnPointMeasurement.acceptedLead({ ok: true, lead_id: 'mock-opted-out' }, 'contact_form', 'bathroom'), false);
   p.setConsent(true);
   assert.equal(p.configs().at(-1)[2].campaign_name, '(not set)');
-  assert.equal(p.scripts.length, 1);
+  // regrant reuses both tags already on the page: still one Google tag and one Clarity tag
+  assert.equal(p.scripts.length, 2);
+  assert.equal(p.window.clarity.q.map(a => Array.from(a).join(':')).join(' '), 'consent consent:false consent');
 });
 test('localhost never loads analytics or stores attribution', () => {
   const p = page(projectUrl(projects[0]).replace('https://onpointprostx.com', 'http://localhost:8768'));

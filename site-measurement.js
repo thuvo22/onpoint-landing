@@ -2,11 +2,15 @@
  * Basic consent mode: no Google library or analytics events before Statistics.
  * No form values, CRM lead IDs, raw URL queries, hashes, or click IDs go to GA4.
  * Only the explicitly approved project campaign IDs below can be retained.
+ * Microsoft Clarity (project zkkr8b3kb1, Thu 2026-11-27: heatmaps and session recordings) loads under the
+ * same Statistics consent and is told to stop when it is withdrawn. Clarity masks typed text by default.
  */
 (function () {
   'use strict';
   if (window.OnPointMeasurement) return;
   var ID = 'G-2ZDYTR9YYK';
+  var CLARITY = 'zkkr8b3kb1';
+  var clarityLoaded = false;
   var KEY = 'opp_visit_v1';
   var loaded = false, viewed = false, accepted = Object.create(null);
   var productionHost = /^(www\.)?onpointprostx\.com$/.test(location.hostname);
@@ -105,6 +109,7 @@
   function consentChanged() {
     window['ga-disable-' + ID] = !allowed();
     if (!allowed()) {
+      if (clarityLoaded && window.clarity) window.clarity('consent', false);
       try { sessionStorage.removeItem(KEY); } catch (_) {}
       // Withdrawal also drops any attribution restored from a previous page.
       visit = classifyVisit();
@@ -133,7 +138,18 @@
       script.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
       document.head.appendChild(script);
     }
+    loadClarity();
     if (!viewed) { viewed = true; event('page_view'); }
+  }
+  function loadClarity() {
+    if (clarityLoaded) { if (window.clarity) window.clarity('consent'); return; }
+    clarityLoaded = true;
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    window.clarity('consent');
+    var t = document.createElement('script');
+    t.async = true;
+    t.src = 'https://www.clarity.ms/tag/' + CLARITY;
+    document.head.appendChild(t);
   }
   window.OnPointMeasurement = {
     // lead_id validates server acceptance and deduplicates locally. It is never sent to GA4.

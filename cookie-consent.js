@@ -123,7 +123,7 @@
   var LABELS = {
     necessary: ["Necessary", "Required for the site to work, such as security and remembering your form entries. These cannot be switched off."],
     preferences: ["Preferences", "Remembers choices you make, like your area or a form you already started."],
-    statistics: ["Statistics", "Tells us which pages people actually read, so we know what is worth writing."],
+    statistics: ["Statistics", "Tells us which pages people actually read and where they get stuck (Google Analytics and Microsoft Clarity), so we know what to fix."],
     marketing: ["Marketing", "Helps us understand how people find us so we can reach the right homeowners."]
   };
 
