@@ -52,8 +52,8 @@
   "sha256": "bf654578068280857f17f015b4bf658f1543d6b82cd815cba7f80ac9fa8fcf27"
  },
  "bathroom/plano.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "103ada4ac398797885f3bb11a616dd938a12a279c605be203d0f99606da1b555"
+  "lastmod": "2026-12-06",
+  "sha256": "8f911ac83822e569f249bc43551fe8e1ceda09f2566eb2bb8815bd8232e3a505"
  },
  "bathroom/prosper.html": {
   "lastmod": "2026-11-17",
@@ -288,40 +288,40 @@
   "sha256": "d7686e6ebacf8cb00055355e6c35f0e73d891b6d8d0c83ef7061b6e63a1daf8e"
  },
  "drywall/frisco.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "51d4a6e030e8b62f41cc518a77491126c8cd7ef1247a7fc7bc7a66db704b8360"
+  "lastmod": "2026-12-06",
+  "sha256": "ac4bb644f027c36d106cfcdd07e7c3d9f4da7938e6dfea23007e15c65a73ab44"
  },
  "drywall/garland.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "db6b65773aeeec8aa34d8185c02ebfb18551a64fbbca269219a30602febd65eb"
+  "lastmod": "2026-12-06",
+  "sha256": "4a718f95727579eac89937a3c44e7a07fc6cd365cd45f6ab18999dc1a7fbb904"
  },
  "drywall/lewisville.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "9556bf7c80e37d84759d5537661ca233d69a03345c5b84c7add14f43e9a46cd1"
+  "lastmod": "2026-12-06",
+  "sha256": "66c360e1fe0ef86ce21985ea13e8ab65bad3e96ec55e81fa62f0294fa7150692"
  },
  "drywall/little-elm.html": {
   "lastmod": "2026-11-17",
   "sha256": "44a5a51fec63a29ffb67c988d5e32f257fe55fab474a519d98e3728e5b7f021f"
  },
  "drywall/mckinney.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "e821a72895ee3a2a609537253089677e99b50770db4169591eac598d305379ed"
+  "lastmod": "2026-12-06",
+  "sha256": "6bbe4533c033154f70f0eb6e43a4d2bd592ac18b63e5fbdcb3c8f270a0dac87a"
  },
  "drywall/murphy.html": {
   "lastmod": "2026-11-17",
   "sha256": "87ea0dcf81678b62d326087e0bb05ab64774164325f30b02178a83c1eed8d699"
  },
  "drywall/plano.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "b3d49adc6a19fdbadd1d076c463e2f44759dac6bcb27d5fd326550dce6ff7c21"
+  "lastmod": "2026-12-06",
+  "sha256": "d16dd3c7adccbd4f5cd945d13177d57ab582a82b09ec2ba55654f5c0d6b493f2"
  },
  "drywall/prosper.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "7b76c5498f1f8c7ad11ea72c3a1784e6e07908e5b257b865b5e225bfb948cb58"
+  "lastmod": "2026-12-06",
+  "sha256": "4529161d31662b5cf87f833078906fd162bba365924af0dd2544be61647a1c97"
  },
  "drywall/richardson.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "925bd4e17d47750df228c623289217aabd3dda7b7acd4ec77277eac069ed52cb"
+  "lastmod": "2026-12-06",
+  "sha256": "0b413e38c1312e38fcfb7f126c8fefb606822c25ddbd784615a24c5b48f54ad1"
  },
  "drywall/rowlett.html": {
   "lastmod": "2026-11-17",
@@ -332,8 +332,8 @@
   "sha256": "5d5d5fe7cc231c2436eaa7bab7abb6a9552aeda0eb8e28e24f79d72d434809f9"
  },
  "drywall/the-colony.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "33f5dbb9a22b49a34260570ca08bc61127ae301e391fcd3041ec6ac684f0d189"
+  "lastmod": "2026-12-06",
+  "sha256": "74c5a7d0b5c8fcf6437781eeeb764e21d57c2d12b40c4ae27f39ed00177e26e0"
  },
  "drywall/wylie.html": {
   "lastmod": "2026-11-17",
@@ -360,8 +360,8 @@
   "sha256": "547fbbb8b634e1e3f50cf3dc1774d508b3de6838bb337a01e0a486005b65cd51"
  },
  "flooring/frisco.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "b47d91bdbd05bde2b9b481ce02958a3ff2bb9ffc75b6647c032580bfe21c2a83"
+  "lastmod": "2026-12-06",
+  "sha256": "320cfae305d7df817cf0970c64396f0948b29044f95c304cf6bd8a70a9595b05"
  },
  "flooring/garland.html": {
   "lastmod": "2026-11-17",
@@ -392,8 +392,8 @@
   "sha256": "49b784720ebb0601efd5d80c56a503ef8f9905015c999fb4d933f28ff14d61f2"
  },
  "flooring/richardson.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "87c2a3055eafd0909a66d905fa5d0c1717cffa0b9e488cb715bee3f3202e4b68"
+  "lastmod": "2026-12-06",
+  "sha256": "20be556492767e090830e49d9b1205d0c2dd2fd8f021b0bdbbd5f8db1a21766e"
  },
  "flooring/rowlett.html": {
   "lastmod": "2026-11-17",
@@ -416,8 +416,8 @@
   "sha256": "172e54ab53b5d9b1a282168583b9a00c0d455b0fde081dea0cc3fd67be351139"
  },
  "index.html": {
-  "lastmod": "2026-11-19",
-  "sha256": "618cddf80cc4dc86f320c537303163af9f3680d52433319268f1ef8937d10e03"
+  "lastmod": "2026-12-06",
+  "sha256": "831add05c98884cf9455c775f3136f922c1636dde614466513d95ab9af0cdba3"
  },
  "painting/addison.html": {
   "lastmod": "2026-11-17",
@@ -500,20 +500,28 @@
   "sha256": "53baad5a1a9c36873d55d2592debaa64b0f08484d1f12143f816fc8e8790cbb9"
  },
  "services/bathroom-remodel.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "a21a78cb05609cb82d87ff389276ecafe55c4d1a989ac012a45bc41d6539bd8c"
+  "lastmod": "2026-12-06",
+  "sha256": "07a54e6ca092138b422e04c802b75c5221c2b91efc8a16a8a7502c810a41a07f"
  },
  "services/ceiling-water-damage-repair.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "7ce6ccf213632acdb0cdc05f4d1bb545559566fe628685a69e21e08d431155ea"
+  "lastmod": "2026-12-06",
+  "sha256": "438d866d2f58d1c0eb68a5dcd97efccf02b9f5d94899fba22da1919b7dab5bb4"
+ },
+ "services/drywall-crack-repair.html": {
+  "lastmod": "2026-12-06",
+  "sha256": "5004938fc8aecc4af0be91ac1ebc4fd76ddd3a4858b2b807b5a64545a628ffbe"
  },
  "services/drywall-repair.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "708ce53c238e47866680f09552a7ebba479c141c5d25f4b98e36e3decb4cffa9"
+  "lastmod": "2026-12-06",
+  "sha256": "ee39ac3a2a9340c9d45040ef7b1298116f112a32386a818f004640fdcc66d7ab"
  },
  "services/flooring.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "e814780ee909b81e049add88760ac76e57a72a6322663f3bf2e3de3f1c210e85"
+  "lastmod": "2026-12-06",
+  "sha256": "45b63eaaa29dbe7f472c21e1822e35af1c284458ed958023922f7f3f27d4d97b"
+ },
+ "services/garage-ceiling-repair.html": {
+  "lastmod": "2026-12-06",
+  "sha256": "d7a52d43357c605dc05a26a8121fab58e0e2124050a00faabfad9e32718f6c2d"
  },
  "services/guest-bathroom-remodel.html": {
   "lastmod": "2026-11-17",
@@ -523,21 +531,33 @@
   "lastmod": "2026-11-17",
   "sha256": "32cd0e6e0539df94b18f5b4075e10c7f2800c635fa42604435d7b7c789613ff7"
  },
+ "services/lvp-flooring-installation.html": {
+  "lastmod": "2026-12-06",
+  "sha256": "dd7c9723c6c7f7f6f5a0804cceaa2e987ea731dd7ffee884b2a53617ba2cb0af"
+ },
  "services/painting.html": {
   "lastmod": "2026-11-17",
   "sha256": "afa492c8df83cabd2571ecdf9ee5d11187286ac2da729a7e306bb1b754017723"
  },
  "services/popcorn-ceiling-removal.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "3985069e45270b29e0fb58839b60a073c8d0b438b4be45e88fc7c423cc6ef6fd"
+  "lastmod": "2026-12-06",
+  "sha256": "183348aeb34a4854d0bb4073232ea39e8e04feefe91839f3337987eb20776968"
+ },
+ "services/shower-pan-repair.html": {
+  "lastmod": "2026-12-06",
+  "sha256": "80cb037ecc549eba066503b75103569c7ec2f73d8ab16adb30c7afa1e646e54f"
+ },
+ "services/skim-coat-retexture.html": {
+  "lastmod": "2026-12-06",
+  "sha256": "7076779d5fa51385059ef3b0019fae66c830c5c50a81bdd5de06986cd7f6d1d0"
  },
  "services/tub-to-shower-conversion.html": {
   "lastmod": "2026-11-17",
   "sha256": "342fcbf3ecd8a33917f27719d3e9fe682ec104d4653017df40cb9a69fae48753"
  },
  "services/walk-in-shower.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "68ba598de2db2245c76e33f251d122c764de8555102cd04dccb56a45ec266397"
+  "lastmod": "2026-12-06",
+  "sha256": "33c6c431aae5eef4904faf333559dfce5a794f010fea669439abb6b98436b530"
  },
  "the-colony/ceiling-water-damage-repair.html": {
   "lastmod": "2026-11-17",

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://onpointprostx.com/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/about.html</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/bathroom/plano.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/bathroom/prosper.html</loc>
@@ -294,15 +294,15 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/frisco.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/garland.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/lewisville.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/little-elm.html</loc>
@@ -310,7 +310,7 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/mckinney.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/murphy.html</loc>
@@ -318,15 +318,15 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/plano.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/prosper.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/richardson.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/rowlett.html</loc>
@@ -338,7 +338,7 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/the-colony.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/drywall/wylie.html</loc>
@@ -366,7 +366,7 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/flooring/frisco.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/flooring/garland.html</loc>
@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/flooring/richardson.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/flooring/rowlett.html</loc>
@@ -502,19 +502,27 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/services/bathroom-remodel.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/services/ceiling-water-damage-repair.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://onpointprostx.com/services/drywall-crack-repair.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/services/drywall-repair.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/services/flooring.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://onpointprostx.com/services/garage-ceiling-repair.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/services/guest-bathroom-remodel.html</loc>
@@ -525,12 +533,24 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
+    <loc>https://onpointprostx.com/services/lvp-flooring-installation.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://onpointprostx.com/services/painting.html</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/services/popcorn-ceiling-removal.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://onpointprostx.com/services/shower-pan-repair.html</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://onpointprostx.com/services/skim-coat-retexture.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/services/tub-to-shower-conversion.html</loc>
@@ -538,7 +558,7 @@
   </url>
   <url>
     <loc>https://onpointprostx.com/services/walk-in-shower.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://onpointprostx.com/the-colony/</loc>
