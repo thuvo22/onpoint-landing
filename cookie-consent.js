@@ -116,7 +116,23 @@
     // edge on phones; the pill sat on top of the Call button (2026-09-03).
     "@media (max-width:639px){body.opp-has-bar .opp-cc-open{bottom:calc(72px + env(safe-area-inset-bottom));opacity:.6;padding:6px 10px;font-size:11px}}",
     ".opp-cc-open:hover{opacity:1}",
-    "@media (max-width:640px){.opp-cc-actions{width:100%}.opp-cc-actions .opp-cc-btn{flex:1 1 auto}}"
+    ".opp-cc-short{display:none}",
+    "@media (max-width:640px){.opp-cc-actions{width:100%}.opp-cc-actions .opp-cc-btn{flex:1 1 auto}}",
+    // Phones (Thu 2026-12-10): the bar was 184px tall at the bottom and sat on
+    // top of the Call / Free Home Visit bar and the hero "Book a Free In-Home
+    // Visit" button. On phones it is now a slim strip at the TOP, about the
+    // height of the site header it covers, so the hero button and the call bar
+    // stay visible. Allow all and Reject all are the same size, side by side.
+    // Layout only: the choices and what they store are unchanged.
+    "@media (max-width:639px){" +
+      ".opp-cc-bar{top:0;bottom:auto;padding:8px 10px;padding-top:calc(8px + env(safe-area-inset-top));box-shadow:0 6px 24px rgba(0,0,0,.25)}" +
+      ".opp-cc-inner{gap:6px;flex-direction:column;align-items:stretch}" +
+      ".opp-cc-copy{flex:0 0 auto;font-size:12.5px;line-height:1.35}.opp-cc-copy a{text-decoration:underline}" +
+      ".opp-cc-long{display:none}.opp-cc-short{display:inline}" +
+      ".opp-cc-actions{display:grid;grid-template-columns:1fr 1fr auto;gap:8px;flex-wrap:nowrap}" +
+      ".opp-cc-actions .opp-cc-btn{padding:9px 8px;font-size:14px;min-height:40px}" +
+      ".opp-cc-actions .opp-cc-link{padding:9px 4px;font-size:13px}" +
+    "}"
   ].join("");
   document.head.appendChild(css);
 
@@ -263,8 +279,9 @@
 
     var inner = el("div", "opp-cc-inner");
     inner.appendChild(el("div", "opp-cc-copy",
-      "<b>We use cookies.</b> Some keep the site working. Others help us understand how people use it so we can make it better. " +
-      "You choose what we may use. Read our <a href='/privacy.html' style='color:#fff'>Privacy Policy</a>."));
+      "<span class='opp-cc-long'><b>We use cookies.</b> Some keep the site working. Others help us understand how people use it so we can make it better. " +
+      "You choose what we may use. Read our <a href='/privacy.html' style='color:#fff'>Privacy Policy</a>.</span>" +
+      "<span class='opp-cc-short'><b>We use cookies.</b> You choose which ones. <a href='/privacy.html' style='color:#fff'>Privacy Policy</a></span>"));
 
     var actions = el("div", "opp-cc-actions");
     var b1 = el("button", "opp-cc-btn opp-cc-accept", "Allow all");
