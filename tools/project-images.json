@@ -2169,29 +2169,29 @@
     ]
   },
   "images/projects/kitchen-sink-wall-brass-faucet.webp": {
-    "sha256": "40d5953dd79dade6566b2a06d08287f65b6204f01a1db4354a80fc0e9343fc9b",
+    "sha256": "2059e8beeec00f074bd4783dcaf7d86923c2075957947f921997340c03aef220",
     "recipe": "webp-q85-method6-lanczos-v1",
-    "original_bytes": 132350,
+    "original_bytes": 137058,
     "original_width": 1152,
     "original_height": 1536,
     "variants": [
       {
-        "path": "images/optimized/kitchen-sink-wall-brass-faucet-5fca48285948-480w.webp",
+        "path": "images/optimized/kitchen-sink-wall-brass-faucet-9087a01130ba-480w.webp",
         "width": 480,
         "height": 640,
-        "bytes": 23636
+        "bytes": 23732
       },
       {
-        "path": "images/optimized/kitchen-sink-wall-brass-faucet-5fca48285948-800w.webp",
+        "path": "images/optimized/kitchen-sink-wall-brass-faucet-9087a01130ba-800w.webp",
         "width": 800,
         "height": 1067,
-        "bytes": 52344
+        "bytes": 53278
       },
       {
-        "path": "images/optimized/kitchen-sink-wall-brass-faucet-5fca48285948-1152w.webp",
+        "path": "images/optimized/kitchen-sink-wall-brass-faucet-9087a01130ba-1152w.webp",
         "width": 1152,
         "height": 1536,
-        "bytes": 91800
+        "bytes": 96188
       }
     ]
   },
