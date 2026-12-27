@@ -64,7 +64,7 @@
       "minimum_price": 20000,
       "typical_range": {
         "min": 30000,
-        "max": 45000
+        "max": 60000
       },
       "price_drivers": [
         "Keeping or changing the layout",
