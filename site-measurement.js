@@ -14,7 +14,7 @@
   var KEY = 'opp_visit_v1';
   var loaded = false, viewed = false, accepted = Object.create(null);
   var productionHost = /^(www\.)?onpointprostx\.com$/.test(location.hostname);
-  var services = ['bathroom', 'repairs', 'painting', 'flooring', 'other', 'unspecified'];
+  var services = ['bathroom', 'kitchen', 'repairs', 'painting', 'flooring', 'other', 'unspecified'];
   // Existing Business Profile posts use the fixed gbp / post tags. Keep the
   // allowlist explicit so free-form campaign values never enter analytics.
   var sourceNames = ['gbp', 'google', 'bing', 'yahoo', 'duckduckgo', 'facebook', 'instagram', 'nextdoor', 'youtube', 'chatgpt', 'perplexity', 'email', 'houzz'];

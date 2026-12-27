@@ -14,25 +14,30 @@
     return Promise.race([fetch(url, options), deadline]).finally(function () { clearTimeout(timer); });
   }
   var serviceLabels = {
-    bathroom: 'Full bathroom remodel', repairs: 'Drywall & interior repairs',
+    bathroom: 'Full bathroom remodel', kitchen: 'Kitchen remodel', repairs: 'Drywall & interior repairs',
     painting: 'Painting', flooring: 'Flooring', other: 'Other residential project'
   };
   function budgetLabel(value) { return ({ under_20k: 'Under $18,000', '20k_30k': '$18,000 to $30,000', '30k_45k': '$30,000 to $45,000', '45k_plus': '$45,000 or more' })[value] || ''; }
   function validService(value) { return Object.prototype.hasOwnProperty.call(serviceLabels, value); }
-  function buttonLabel() { return service.value === 'bathroom' ? 'Book my free in-home visit' : 'Request my project quote'; }
+  function isVisit(value) { return value === 'bathroom' || value === 'kitchen'; }
+  function buttonLabel() { return isVisit(service.value) ? 'Book my free in-home visit' : 'Request my project quote'; }
   function updateService() {
     var bathroom = service.value === 'bathroom';
-    document.getElementById('contactHeading').textContent = bathroom ? 'Start your bathroom remodel' : 'Tell us about your project';
+    var kitchen = service.value === 'kitchen';
+    document.getElementById('contactHeading').textContent = bathroom ? 'Start your bathroom remodel' : (kitchen ? 'Start your kitchen remodel' : 'Tell us about your project');
     document.getElementById('contactIntro').textContent = bathroom
       ? 'Tell us about your bathroom, the changes you want, and your preferred timing. We will contact you to discuss the next step.'
+      : kitchen ? 'Tell us about your kitchen, the changes you want, and your preferred timing. We will contact you to discuss the next step.'
       : (service.value ? 'Need help with drywall, painting, flooring or interior repairs? Tell us about the work so we can discuss a quote.' : 'Planning a bathroom remodel or need help with repairs? Choose your service and tell us what you have in mind.');
     document.getElementById('bathroomPlanningNote').hidden = !bathroom;
+    var kitchenNote = document.getElementById('kitchenPlanningNote');
+    if (kitchenNote) kitchenNote.hidden = !kitchen;
     var budgetField = document.getElementById('bathroomBudgetField');
     if (budgetField) budgetField.hidden = !bathroom;
     if (!bathroom && f.budget) f.budget.value = '';
     var repairNote = document.getElementById('repairMinimumNote');
     if (repairNote) repairNote.hidden = service.value !== 'repairs';
-    f.message.placeholder = bathroom ? 'What would you change in your bathroom, and when would you like to begin?' : 'Describe your project and when you hope to get started.';
+    f.message.placeholder = bathroom ? 'What would you change in your bathroom, and when would you like to begin?' : kitchen ? 'What would you change in your kitchen, and when would you like to begin?' : 'Describe your project and when you hope to get started.';
     btn.textContent = service.value ? buttonLabel() : 'Send my project request';
   }
   var requestedService = new URLSearchParams(location.search).get('service');
@@ -120,7 +125,7 @@
       var res = await r.json().catch(function(){return {};});
       if (res.ok !== true) throw new Error('failed');
       submitted = true;
-      var acceptedMessage = selectedService === 'bathroom' ? 'Thank you. We received your request for a free in-home visit.' : 'Thank you. We received your project request.';
+      var acceptedMessage = isVisit(selectedService) ? 'Thank you. We received your request for a free in-home visit.' : 'Thank you. We received your project request.';
       btn.textContent = 'Request sent';
       say(acceptedMessage + ' We will contact you about the next step.', true);
       msg.focus();
@@ -133,7 +138,7 @@
       }
       grid.querySelectorAll('img').forEach(function (img) { URL.revokeObjectURL(img.src); });
       f.reset(); service.value = selectedService; updateService(); photos = []; grid.innerHTML = ''; count();
-      say((selectedService === 'bathroom' ? 'Thank you. We will call you to set up your free in-home visit.' : 'Thank you. We will contact you about your project request.') + note + ' If you need us sooner, call (469) 617-5235.', true);
+      say((isVisit(selectedService) ? 'Thank you. We will call you to set up your free in-home visit.' : 'Thank you. We will contact you about your project request.') + note + ' If you need us sooner, call (469) 617-5235.', true);
       msg.focus();
     } catch (err) {
       say(err && err.message && err.message !== 'failed' ? err.message

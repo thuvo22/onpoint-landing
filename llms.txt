@@ -1,9 +1,10 @@
 # OnPoint Pros
 
-> Family-owned residential remodeler based in Allen, Texas, founded by Dillon Hubbard. Primary service: full-tile bathroom remodels for primary, guest and hall bathrooms (tear-out and rebuild, custom tile showers, tub-to-shower conversions). Also drywall repair, interior painting and flooring installation. Fully insured. Google reviews: https://www.google.com/maps?cid=12396670433062033498. Current rating and count: https://bathroom.onpointprostx.com/api/reviews (cached for up to 24 hours). Phone: (469) 617-5235. Email: team@onpointprostx.com.
+> Family-owned residential remodeler based in Allen, Texas, founded by Dillon Hubbard. Primary service: full-tile bathroom remodels for primary, guest and hall bathrooms (tear-out and rebuild, custom tile showers, tub-to-shower conversions). Also kitchen remodeling (from 2027), drywall repair, interior painting and flooring installation. Fully insured. Google reviews: https://www.google.com/maps?cid=12396670433062033498. Current rating and count: https://bathroom.onpointprostx.com/api/reviews (cached for up to 24 hours). Phone: (469) 617-5235. Email: team@onpointprostx.com.
 
 ## Key facts
 - Full bathroom remodels start at $18,000. Most full-tile bathroom remodels are $25,000 to $45,000 depending on scope and finishes. Every project receives its own fixed quote.
+- Kitchen remodels start at $20,000. Most are $30,000 to $45,000, depending on keeping or changing the layout, new or painted cabinets, countertop material, tile or slab backsplash, lighting and moved appliances. Warranty terms are written into each kitchen agreement.
 - Process: a quick call and a free in-home visit with Dillon (measurements and a price range), then layout and selections planned together and a written fixed-price scope, then materials staged before demolition.
 - Shower waterproofing: a connected system behind the shower tile and under the shower floor. Every new tiled shower gets a documented 24-hour flood test before the floor tile is installed.
 - Licensed master plumbers and licensed electricians. OnPoint Pros handles required permits and inspections, with expected fees itemized in the quote.
@@ -15,6 +16,7 @@
 ## Core pages
 - [Home](https://onpointprostx.com/): bathroom remodeling and tile in North Dallas, services, service areas.
 - [Full-Tile Bathroom Remodeling](https://onpointprostx.com/services/bathroom-remodel.html): scope, pricing, process, waterproofing, warranty, project photos.
+- [Kitchen Remodeling](https://onpointprostx.com/services/kitchen-remodel.html): cabinets (new or painted), countertops, backsplash, sink and faucet, lighting, flooring, paint and drywall; from $20,000, most $30,000 to $45,000.
 - [Walk-In Shower Remodels](https://onpointprostx.com/services/walk-in-shower.html): walk-in tile showers built as part of a full bathroom remodel; from $18,000.
 - [Tub-to-Shower Conversions](https://onpointprostx.com/services/tub-to-shower-conversion.html): tub removed, drain and valve moved, waterproofed and flood-tested tile shower; from $18,000.
 - [Guest and Hall Bathroom Remodels](https://onpointprostx.com/services/guest-bathroom-remodel.html): the full-tile remodel scope in a smaller room; from $18,000.
@@ -45,6 +47,9 @@
 - [Rowlett](https://onpointprostx.com/bathroom/rowlett.html)
 - [Garland](https://onpointprostx.com/bathroom/garland.html)
 
+## Kitchen remodeling by city
+- [Allen](https://onpointprostx.com/kitchen/allen.html)
+
 ## Remodeling and repair by city
 - [Allen](https://onpointprostx.com/dfw/allen.html), [Plano](https://onpointprostx.com/dfw/plano.html), [Frisco](https://onpointprostx.com/dfw/frisco.html), [McKinney](https://onpointprostx.com/dfw/mckinney.html), [Prosper](https://onpointprostx.com/dfw/prosper.html), [Celina](https://onpointprostx.com/dfw/celina.html), [The Colony](https://onpointprostx.com/dfw/the-colony.html), [Little Elm](https://onpointprostx.com/dfw/little-elm.html), [Carrollton](https://onpointprostx.com/dfw/carrollton.html), [Lewisville](https://onpointprostx.com/dfw/lewisville.html), [Coppell](https://onpointprostx.com/dfw/coppell.html), [Richardson](https://onpointprostx.com/dfw/richardson.html), [Addison](https://onpointprostx.com/dfw/addison.html), [Wylie](https://onpointprostx.com/dfw/wylie.html), [Murphy](https://onpointprostx.com/dfw/murphy.html), [Sachse](https://onpointprostx.com/dfw/sachse.html), [Rowlett](https://onpointprostx.com/dfw/rowlett.html), [Garland](https://onpointprostx.com/dfw/garland.html)
 
@@ -73,3 +78,8 @@
 - [Permits in DFW](https://onpointprostx.com/blog/permits-dfw.html)
 - [Living through a remodel](https://onpointprostx.com/blog/living-through-remodel.html)
 - [How to pick a DFW contractor](https://onpointprostx.com/blog/how-to-pick-dfw-contractor.html)
+
+## Kitchen guides
+- [Kitchen vs. bathroom remodel ROI](https://onpointprostx.com/blog/kitchen-vs-bathroom-roi.html)
+- [Kitchen cabinet styles](https://onpointprostx.com/blog/cabinet-styles-dfw.html)
+- [Quartz vs. granite countertops](https://onpointprostx.com/blog/quartz-vs-granite.html)

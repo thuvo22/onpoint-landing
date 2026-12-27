@@ -12,6 +12,8 @@
  *   - pages with no #estimate get only the sticky bar, linking to contact.
  *   - the main bathroom hub (or #estimate[data-service="bathroom"]) starts
  *     a quick call and a free in-home visit; other service/city pages retain their estimate flow.
+ *   - kitchen pages (/kitchen/, the kitchen pillar, or data-service="kitchen", added 2026-12-26)
+ *     use the same in-home visit flow with kitchen copy and no bathroom budget field.
  * Never on /list/ (Meta funnel has its own form) or /contact.html.
  *
  * Posts to the same endpoint as contact.html with page = the path, so the
@@ -27,6 +29,7 @@
   var PHONE_TEL = (bodyEl && bodyEl.getAttribute('data-tel')) || 'tel:+14696175235';
   var API = 'https://api.onpointpros.io/leads/landing-list';
   var isBathroom = false;
+  var isKitchen = false;
   var isHomepage = path === '/' || path === '/index.html';
   var serviceType = 'unspecified';
   function timedFetch(url, options, milliseconds) {
@@ -38,7 +41,7 @@
     return Promise.race([fetch(url, options), deadline]).finally(function () { clearTimeout(timer); });
   }
   var serviceLabels = {
-    bathroom: 'Full bathroom remodel', repairs: 'Drywall & interior repairs',
+    bathroom: 'Full bathroom remodel', kitchen: 'Kitchen remodel', repairs: 'Drywall & interior repairs',
     painting: 'Painting', flooring: 'Flooring', other: 'Other residential project'
   };
 
@@ -46,7 +49,8 @@
   // Thu 2026-11-19: the ZIP code came off the form, then went back on as an optional field the same evening.
   // It tells Dillon where the job is and lets the backend hold an out-of-area request; nobody is stopped by leaving it blank.
   var ASK_ZIP = true;
-  function submitLabel() { return isBathroom ? 'Book my free in-home visit' : 'Get my free on-site estimate'; }
+  function isVisit() { return isBathroom || isKitchen; }
+  function submitLabel() { return isVisit() ? 'Book my free in-home visit' : 'Get my free on-site estimate'; }
 
   function pageName() {
     var p = path.replace(/^\//, '').replace(/\.html$/, '').replace(/\/index$/, '') || 'home';
@@ -100,18 +104,20 @@
     return '' +
       '<form class="opp-est-form mt-8 mx-auto max-w-xl text-left bg-white rounded-2xl shadow-2xl p-5 sm:p-6" novalidate>' +
         '<input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">' +
-        '<p class="text-slate-900 font-extrabold text-lg mb-1">' + (isBathroom ? 'Tell us about your bathroom' : 'Or get your price by text') + '</p>' +
+        '<p class="text-slate-900 font-extrabold text-lg mb-1">' + (isBathroom ? 'Tell us about your bathroom' : (isKitchen ? 'Tell us about your kitchen' : 'Or get your price by text')) + '</p>' +
         '<p class="text-slate-600 text-sm mb-4">' + (isBathroom
           ? 'Full bathroom remodels start at $18,000. Begin with a quick call and a free in-home visit. Dillon measures the room and gives you a price range, and you get a fixed written price before any work starts.'
-          : 'Tell us what you need. We reply the same day.') + '</p>' +
+          : (isKitchen
+            ? 'Kitchen remodels start at $20,000. Begin with a quick call and a free in-home visit. Dillon measures the kitchen and gives you a price range, and you get a fixed written price before any work starts.'
+            : 'Tell us what you need. We reply the same day.')) + '</p>' +
         '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">' +
           '<label class="block text-sm font-semibold text-slate-900">Name<input type="text" name="name" required autocomplete="name" placeholder="Your name" class="' + fieldClass + '"></label>' +
           '<label class="block text-sm font-semibold text-slate-900">Phone<input type="tel" name="phone" required autocomplete="tel" placeholder="Mobile phone" class="' + fieldClass + '"></label>' +
         '</div>' +
-        (!ASK_ZIP ? '' : '<label class="block mt-3 text-sm font-semibold text-slate-900">' + (isBathroom ? 'Project ZIP code' : 'ZIP code of the home') + ' <span class="font-normal text-slate-500">(optional)</span><input type="text" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="10" placeholder="75002" class="' + fieldClass + '"></label>') +
+        (!ASK_ZIP ? '' : '<label class="block mt-3 text-sm font-semibold text-slate-900">' + (isVisit() ? 'Project ZIP code' : 'ZIP code of the home') + ' <span class="font-normal text-slate-500">(optional)</span><input type="text" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="10" placeholder="75002" class="' + fieldClass + '"></label>') +
         (isBathroom ? '<label class="block mt-3 text-sm font-semibold text-slate-900">Budget range (optional)<select name="budget" class="' + fieldClass + '"><option value="">Not sure yet</option><option value="under_20k">Under $18,000</option><option value="20k_30k">$18,000 to $30,000</option><option value="30k_45k">$30,000 to $45,000</option><option value="45k_plus">$45,000 or more</option></select></label>' : '') +
-        '<label class="block mt-3 text-sm font-semibold text-slate-900">' + (isBathroom ? 'Project scope &amp; preferred timing' : 'What do you need done?') +
-          '<textarea name="message" rows="3" required placeholder="' + (isBathroom ? 'What would you change in your bathroom, and when would you like to begin?' : 'Tell us about your project.') + '" class="' + fieldClass + '"></textarea></label>' +
+        '<label class="block mt-3 text-sm font-semibold text-slate-900">' + (isVisit() ? 'Project scope &amp; preferred timing' : 'What do you need done?') +
+          '<textarea name="message" rows="3" required placeholder="' + (isBathroom ? 'What would you change in your bathroom, and when would you like to begin?' : (isKitchen ? 'What would you change in your kitchen, and when would you like to begin?' : 'Tell us about your project.')) + '" class="' + fieldClass + '"></textarea></label>' +
         '<label class="mt-3 flex items-start gap-2 text-xs text-slate-600 leading-relaxed">' +
           '<input type="checkbox" name="sms_consent" value="yes" class="mt-0.5 h-4 w-4 shrink-0 accent-red-600">' +
           '<span>I agree to receive text messages from OnPoint Pros about my project request at the number above. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out or HELP for help. Consent is optional and is not a condition of purchase. <a href="/privacy.html" class="underline">Privacy</a> and <a href="/terms.html" class="underline">Terms</a>.</span>' +
@@ -167,7 +173,7 @@
         submitted = true;
         form.querySelectorAll('input,textarea,select').forEach(function (el) { if (el.type !== 'hidden') el.disabled = true; });
         btn.remove();
-        say((isBathroom ? 'Thank you. We will call you to set up your free in-home visit.' : 'Thank you. We will contact you about your project request.') + ' Need us sooner? Call ' + PHONE_DISPLAY + '.', true);
+        say((isVisit() ? 'Thank you. We will call you to set up your free in-home visit.' : 'Thank you. We will contact you about your project request.') + ' Need us sooner? Call ' + PHONE_DISPLAY + '.', true);
         msg.focus();
         try { if (window.OnPointMeasurement) window.OnPointMeasurement.acceptedLead(res, 'estimate_form', serviceType); } catch (_) {}
       } catch (err) {
@@ -197,7 +203,7 @@
     if (document.querySelector('.opp-sticky-bar')) return;
     var contactTarget = '/contact.html' + (Object.prototype.hasOwnProperty.call(serviceLabels, serviceType) ? '?service=' + encodeURIComponent(serviceType) : '');
     var target = isHomepage ? '/contact.html' : (hasForm ? '#estimate' : contactTarget);
-    var actionLabel = isBathroom ? 'Free Home Visit' : 'Request a Quote';
+    var actionLabel = isVisit() ? 'Free Home Visit' : 'Request a Quote';
     var bar = document.createElement('div');
     bar.className = 'opp-sticky-bar sm:hidden fixed inset-x-0 bottom-0 z-40 bg-white/95 backdrop-blur border-t border-slate-200 px-3 py-2 flex gap-2';
     bar.style.paddingBottom = 'calc(0.5rem + env(safe-area-inset-bottom))';
@@ -222,7 +228,8 @@
     var sec = document.getElementById('estimate');
     var declaredService = (sec && sec.getAttribute('data-service')) || document.body.getAttribute('data-contact-service') || '';
     isBathroom = path === '/services/bathroom-remodel.html' || /^\/bathroom\//.test(path) || declaredService === 'bathroom';
-    serviceType = isBathroom ? 'bathroom' : (Object.prototype.hasOwnProperty.call(serviceLabels, declaredService) ? declaredService :
+    isKitchen = !isBathroom && (path === '/services/kitchen-remodel.html' || /^\/kitchen\//.test(path) || declaredService === 'kitchen');
+    serviceType = isBathroom ? 'bathroom' : isKitchen ? 'kitchen' : (Object.prototype.hasOwnProperty.call(serviceLabels, declaredService) ? declaredService :
       (/^\/drywall\/|^\/the-colony\/|\/drywall-repair\.html$/.test(path) ? 'repairs' :
       (/^\/painting\/|\/painting\.html$/.test(path) ? 'painting' :
       (/^\/flooring\/|\/flooring\.html$/.test(path) ? 'flooring' : 'unspecified'))));

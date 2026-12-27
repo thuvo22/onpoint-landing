@@ -8,8 +8,8 @@
   "sha256": "dbb6af52f599af6c7c218888d427d1d5cc81ed6e9ca8d2d7e2edb9a6188e85a3"
  },
  "bathroom/allen.html": {
-  "lastmod": "2026-12-02",
-  "sha256": "6d5c12700115b56d147f5a3515aeacf2023f0099438912dde3c28a4a8ab4eee6"
+  "lastmod": "2026-12-26",
+  "sha256": "88bd2ab6de552f6934cecc250c0644baa71b407f438fa90f262934fb20b930c6"
  },
  "bathroom/carrollton.html": {
   "lastmod": "2026-11-17",
@@ -44,12 +44,12 @@
   "sha256": "92caa0e0acc39bea114e494780b8a94f6ef525152d345f4908ea323f335e3587"
  },
  "bathroom/mckinney.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "20731301f96be7d19ba0d8c05b7a5e25b07e906e670ee937b698cf29daebf8cc"
+  "lastmod": "2026-12-26",
+  "sha256": "41d8ad7a53b82377988095e7c9bdd7bbd4559d43677812fd46bee86afe2a2a58"
  },
  "bathroom/murphy.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "bf654578068280857f17f015b4bf658f1543d6b82cd815cba7f80ac9fa8fcf27"
+  "lastmod": "2026-12-26",
+  "sha256": "605c907046619df99716222284adff0dbb9f1a85270d1b58b8e4f484a1e0ff2c"
  },
  "bathroom/plano.html": {
   "lastmod": "2026-12-06",
@@ -60,36 +60,36 @@
   "sha256": "ea2b2626880722693fc8f73bf05245e0374a23e46697087ba1d718f7979bef1b"
  },
  "bathroom/richardson.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "334b771eb0b609a0a20878a764eddf662ef3a7dd0d0bd2e0e6680e72a257a8b3"
+  "lastmod": "2026-12-26",
+  "sha256": "b0f7b28603f49680f7255e48c0295600cdb91b504e7e964d788ba47ee1bcdffd"
  },
  "bathroom/rowlett.html": {
   "lastmod": "2026-11-17",
   "sha256": "36b5f5324ef1a6952850c8ba4f78b002af3f91cf05dbaa3b27f251f56032fbe7"
  },
  "bathroom/sachse.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "756f5765fc3bd7fa0b7f0b2d2e525c3d76482aa020c6f6d15212bb0d896c1b37"
+  "lastmod": "2026-12-26",
+  "sha256": "afd2665a42b18301dacceb3e4a47018f4dc0d283cdd105b7859ffd522e94cfae"
  },
  "bathroom/the-colony.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "d88bd9b7ee8ce5d943452d53b2c6f89f43803733afcbad190f4e8924746127a6"
+  "lastmod": "2026-12-26",
+  "sha256": "f7e071b2922a71f1ea1a00eda882983f2f2ce6fa2dbcacfaf11c0e1961db609b"
  },
  "bathroom/wylie.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "7f538006f41edbe57d3bfb2db4b080e8dc4881313d2c4a7a426ab039f9a92c95"
+  "lastmod": "2026-12-26",
+  "sha256": "594360aa8d42108787f92868cd17f859978fc67ec75ae351dc5c58eeb32d876f"
  },
  "blog/bathroom-remodel-cost-dfw.html": {
   "lastmod": "2026-11-30",
   "sha256": "99f4fda2a585ba422d60f8387ef8e6334b9777884757760da2bf1dcc98e765f5"
  },
  "blog/best-flooring-dfw-homes.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "183269bd9e258ea6036e3b10b985a9cd8ad22c0939979d1e5a57e5cb995ffe0b"
+  "lastmod": "2026-12-26",
+  "sha256": "c9ee559dbf92cb7746493241bd22c5661208282360bf0b7b84b96d1ac59f0dbd"
  },
  "blog/cabinet-styles-dfw.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "956ffc047389916b31bb804b46a57226082e74754462385f8858eda3699eab60"
+  "lastmod": "2026-12-26",
+  "sha256": "b2c1420e7554602e0accf2142fc1e5dd93daf24e9cae78fa278cfc2e6755e1c8"
  },
  "blog/case-plano-master-bath.html": {
   "lastmod": "2026-11-17",
@@ -136,16 +136,16 @@
   "sha256": "a223eaf2e0e64e95748bab9756eabbd211bb4f6cc4d6ef3c074af841f10ae385"
  },
  "blog/kitchen-vs-bathroom-roi.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "bcd858589b5193c372d0570188bc0c8e60f2150624fecc464242ca475d897033"
+  "lastmod": "2026-12-26",
+  "sha256": "c731fdd064e8a39baa333429d023ca13e30f6b91a6cbecb1314e6247a708b851"
  },
  "blog/living-through-remodel.html": {
   "lastmod": "2026-11-17",
   "sha256": "394a7ba0322f2dec2b7f8a3b6c2150f610b7f6da0e03240114bc7e791a58f271"
  },
  "blog/lvp-vs-hardwood.html": {
-  "lastmod": "2026-11-30",
-  "sha256": "f70516c877f7413386366b4b26d15f7c883e012d92f69dcc4171e5a080391d3f"
+  "lastmod": "2026-12-26",
+  "sha256": "945897b254659ee39c7f81db3fac5d947231e22589d721d327491d400255ff70"
  },
  "blog/painting-cost-dfw.html": {
   "lastmod": "2026-11-30",
@@ -164,8 +164,8 @@
   "sha256": "d5e9566d489ca2e9d8e7b1951567e8d46dc2e0fb270156417e1a41ecd78d5b8b"
  },
  "blog/quartz-vs-granite.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "a1c1f16230a8fd96557caae4d76f22c3f9fe3c424ba8070191c8b7a1110d025f"
+  "lastmod": "2026-12-26",
+  "sha256": "fe40798ceb8ef79c4b300e7c571d0fdd292712dc42b69b5bf11c1414920094bc"
  },
  "blog/remodel-timeline-dfw.html": {
   "lastmod": "2026-11-30",
@@ -188,16 +188,16 @@
   "sha256": "118063cd4e719fdfa516b7df2e61728f101def7ec27ae88699fe24b6c251c0af"
  },
  "contact.html": {
-  "lastmod": "2026-11-19",
-  "sha256": "b5d6ce316939bf22fc5708b4eb704d7ae293c6dffa222ec128a71cefff5043e5"
+  "lastmod": "2026-12-26",
+  "sha256": "3749bbfae71711608eff764ff83f0f692c3609748476e20b9d3fa07d95e41a78"
  },
  "dfw/addison.html": {
   "lastmod": "2026-11-17",
   "sha256": "c4d11412de42b88d79a94b14b6b6e91bce7558ae20475216e9dadaee850d1636"
  },
  "dfw/allen.html": {
-  "lastmod": "2026-12-02",
-  "sha256": "b6153e5a928edd77dcb78cb46ff9aab76d10ebfdac5d0c9b54d2096145782514"
+  "lastmod": "2026-12-26",
+  "sha256": "4ab57a552fdc5b767f41c345d20e36a395c915236c8bcf3958f00f1a15caa8c8"
  },
  "dfw/carrollton.html": {
   "lastmod": "2026-11-17",
@@ -416,8 +416,12 @@
   "sha256": "172e54ab53b5d9b1a282168583b9a00c0d455b0fde081dea0cc3fd67be351139"
  },
  "index.html": {
-  "lastmod": "2026-12-06",
-  "sha256": "831add05c98884cf9455c775f3136f922c1636dde614466513d95ab9af0cdba3"
+  "lastmod": "2026-12-26",
+  "sha256": "722b08a783d445a5df3065b5390eae463f93b48840030bdb74d5d14806e23c26"
+ },
+ "kitchen/allen.html": {
+  "lastmod": "2026-12-26",
+  "sha256": "4caa42af5d534403bb738e1fb83f7690ea7a2a633ec7b3474d9533358e740a42"
  },
  "painting/addison.html": {
   "lastmod": "2026-11-17",
@@ -500,8 +504,8 @@
   "sha256": "53baad5a1a9c36873d55d2592debaa64b0f08484d1f12143f816fc8e8790cbb9"
  },
  "services/bathroom-remodel.html": {
-  "lastmod": "2026-12-06",
-  "sha256": "07a54e6ca092138b422e04c802b75c5221c2b91efc8a16a8a7502c810a41a07f"
+  "lastmod": "2026-12-26",
+  "sha256": "48a84a9af3f88c3a441059d7f1dabf44eb7e51873d36faf0f90c865f375fdcfe"
  },
  "services/ceiling-water-damage-repair.html": {
   "lastmod": "2026-12-06",
@@ -530,6 +534,10 @@
  "services/home-refresh.html": {
   "lastmod": "2026-11-17",
   "sha256": "32cd0e6e0539df94b18f5b4075e10c7f2800c635fa42604435d7b7c789613ff7"
+ },
+ "services/kitchen-remodel.html": {
+  "lastmod": "2026-12-26",
+  "sha256": "d37cb300416abeb3761cb471894d51ddc40feb8323058f03d492175d6d7e835c"
  },
  "services/lvp-flooring-installation.html": {
   "lastmod": "2026-12-06",

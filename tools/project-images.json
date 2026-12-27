@@ -2060,6 +2060,141 @@
       }
     ]
   },
+  "images/projects/kitchen-brass-pendant-slab-backsplash.webp": {
+    "sha256": "0f37bb4eba3c66c7d436746540965671c99ad0b9f86bd55d66c16968b03c4ac4",
+    "recipe": "webp-q85-method6-lanczos-v1",
+    "original_bytes": 92606,
+    "original_width": 1152,
+    "original_height": 1536,
+    "variants": [
+      {
+        "path": "images/optimized/kitchen-brass-pendant-slab-backsplash-c2894819fc1c-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 17570
+      },
+      {
+        "path": "images/optimized/kitchen-brass-pendant-slab-backsplash-c2894819fc1c-800w.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 37284
+      },
+      {
+        "path": "images/optimized/kitchen-brass-pendant-slab-backsplash-c2894819fc1c-1152w.webp",
+        "width": 1152,
+        "height": 1536,
+        "bytes": 63238
+      }
+    ]
+  },
+  "images/projects/kitchen-olive-island-drawer-microwave.webp": {
+    "sha256": "3767bfaefda7256a0e8df93a9e04e50e8381282f1518964c6132361a8f03feeb",
+    "recipe": "webp-q85-method6-lanczos-v1",
+    "original_bytes": 221954,
+    "original_width": 1152,
+    "original_height": 1536,
+    "variants": [
+      {
+        "path": "images/optimized/kitchen-olive-island-drawer-microwave-eb743f6d28b7-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 34034
+      },
+      {
+        "path": "images/optimized/kitchen-olive-island-drawer-microwave-eb743f6d28b7-800w.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 85342
+      },
+      {
+        "path": "images/optimized/kitchen-olive-island-drawer-microwave-eb743f6d28b7-1152w.webp",
+        "width": 1152,
+        "height": 1536,
+        "bytes": 164436
+      }
+    ]
+  },
+  "images/projects/kitchen-plaster-range-hood.webp": {
+    "sha256": "a6eee31e45ddb4a49cc6d7a802734c1250359cdbb840500fc5e5dc523b4e06d9",
+    "recipe": "webp-q85-method6-lanczos-v1",
+    "original_bytes": 167110,
+    "original_width": 1152,
+    "original_height": 1536,
+    "variants": [
+      {
+        "path": "images/optimized/kitchen-plaster-range-hood-4cba791e76d5-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 27184
+      },
+      {
+        "path": "images/optimized/kitchen-plaster-range-hood-4cba791e76d5-800w.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 65156
+      },
+      {
+        "path": "images/optimized/kitchen-plaster-range-hood-4cba791e76d5-1152w.webp",
+        "width": 1152,
+        "height": 1536,
+        "bytes": 119022
+      }
+    ]
+  },
+  "images/projects/kitchen-sage-shaker-island.webp": {
+    "sha256": "20e122dff2ea51f41675587845dc157891fedb1e2519c192260df17e5f165413",
+    "recipe": "webp-q85-method6-lanczos-v1",
+    "original_bytes": 212594,
+    "original_width": 1152,
+    "original_height": 1536,
+    "variants": [
+      {
+        "path": "images/optimized/kitchen-sage-shaker-island-4947764a5bcc-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 32046
+      },
+      {
+        "path": "images/optimized/kitchen-sage-shaker-island-4947764a5bcc-800w.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 80330
+      },
+      {
+        "path": "images/optimized/kitchen-sage-shaker-island-4947764a5bcc-1152w.webp",
+        "width": 1152,
+        "height": 1536,
+        "bytes": 155752
+      }
+    ]
+  },
+  "images/projects/kitchen-sink-wall-brass-faucet.webp": {
+    "sha256": "40d5953dd79dade6566b2a06d08287f65b6204f01a1db4354a80fc0e9343fc9b",
+    "recipe": "webp-q85-method6-lanczos-v1",
+    "original_bytes": 132350,
+    "original_width": 1152,
+    "original_height": 1536,
+    "variants": [
+      {
+        "path": "images/optimized/kitchen-sink-wall-brass-faucet-5fca48285948-480w.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 23636
+      },
+      {
+        "path": "images/optimized/kitchen-sink-wall-brass-faucet-5fca48285948-800w.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 52344
+      },
+      {
+        "path": "images/optimized/kitchen-sink-wall-brass-faucet-5fca48285948-1152w.webp",
+        "width": 1152,
+        "height": 1536,
+        "bytes": 91800
+      }
+    ]
+  },
   "images/projects/plano-bath-after.webp": {
     "sha256": "03363096cd63fd2e9ce04e77068eb924f99104f0a1ac43a4547baaf5ac065e2f",
     "recipe": "webp-q85-method6-lanczos-v1",

@@ -7,7 +7,7 @@
     "address": "1305 Spring St, Allen, TX 75002",
     "insurance": "Fully insured"
   },
-  "updated": "2026-11-17",
+  "updated": "2026-12-26",
   "currency": "USD",
   "note": "Planning prices published by OnPoint Pros. They are not quotes: every project gets its own fixed written quote after we see the room.",
   "services": [
@@ -57,6 +57,25 @@
         "telephone": "+1-469-933-0888",
         "address": "5752 Grandscape Blvd Ste 225, The Colony, TX 75056"
       }
+    },
+    {
+      "service": "Kitchen remodel",
+      "page": "https://onpointprostx.com/services/kitchen-remodel.html",
+      "minimum_price": 20000,
+      "typical_range": {
+        "min": 30000,
+        "max": 45000
+      },
+      "price_drivers": [
+        "Keeping or changing the layout",
+        "New cabinets or painting existing cabinets",
+        "Countertop material",
+        "Tile or full slab backsplash",
+        "Lighting",
+        "Appliances moved"
+      ],
+      "how_it_starts": "A quick call and a free in-home visit with Dillon (measurements and a price range), then a fixed written price before any work starts.",
+      "warranty": "Warranty terms are written into the agreement before work starts."
     },
     {
       "service": "Interior painting",
