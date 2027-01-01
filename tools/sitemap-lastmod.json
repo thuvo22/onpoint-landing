@@ -60,8 +60,8 @@
   "sha256": "ea2b2626880722693fc8f73bf05245e0374a23e46697087ba1d718f7979bef1b"
  },
  "bathroom/richardson.html": {
-  "lastmod": "2026-12-26",
-  "sha256": "b0f7b28603f49680f7255e48c0295600cdb91b504e7e964d788ba47ee1bcdffd"
+  "lastmod": "2026-12-31",
+  "sha256": "eee6c75c9c612f144b4fa70a93a390d06c14eaa1f9fdb3d0cb6d946ac87c9b63"
  },
  "bathroom/rowlett.html": {
   "lastmod": "2026-11-17",
@@ -248,8 +248,8 @@
   "sha256": "0cc50ddc3e33a22f7d61d26a84f2833cda8f92bbfd8d789a1dfb6da9d3f55421"
  },
  "dfw/richardson.html": {
-  "lastmod": "2026-11-17",
-  "sha256": "c57d7940c9e196d76f5be6eaa198b8195a6f30064fe7ce938c0cf2c138ea65e5"
+  "lastmod": "2026-12-31",
+  "sha256": "88c65bfd2629c06b1fbd0c21bfcd4fcbadd73c2a638a6b185e47ba9d65d926ed"
  },
  "dfw/rowlett.html": {
   "lastmod": "2026-11-17",
@@ -420,8 +420,8 @@
   "sha256": "722b08a783d445a5df3065b5390eae463f93b48840030bdb74d5d14806e23c26"
  },
  "kitchen/allen.html": {
-  "lastmod": "2026-12-26",
-  "sha256": "c313e4d73b64ae0d85f2717f07fa48e6bc70a154892dddb632812b8c090a5066"
+  "lastmod": "2026-12-31",
+  "sha256": "9c2a6fa2d770e1213f5f4c0720e67e15dae0e1d69dfc06b99303b7371bf1142d"
  },
  "painting/addison.html": {
   "lastmod": "2026-11-17",
@@ -499,6 +499,10 @@
   "lastmod": "2026-11-17",
   "sha256": "10abd5f950ac86f8fca60aa33ae884c00deda14cd5ecf83a3ea79cadf424aaf2"
  },
+ "richardson/index.html": {
+  "lastmod": "2026-12-31",
+  "sha256": "667864cc3042e979b0b7e0129d17341afa766519e37670282e8a658893ff5cb0"
+ },
  "services/accessible-shower.html": {
   "lastmod": "2026-11-17",
   "sha256": "53baad5a1a9c36873d55d2592debaa64b0f08484d1f12143f816fc8e8790cbb9"
@@ -536,8 +540,8 @@
   "sha256": "32cd0e6e0539df94b18f5b4075e10c7f2800c635fa42604435d7b7c789613ff7"
  },
  "services/kitchen-remodel.html": {
-  "lastmod": "2026-12-26",
-  "sha256": "065b47f27f06c9d8b12bd8d7f3ec85692596d7cac436398a97b55748dc16af6b"
+  "lastmod": "2026-12-31",
+  "sha256": "bb14648c4683920c015b3c9984ca10c4a273b5cc53d2de90b25dda1da14454a4"
  },
  "services/lvp-flooring-installation.html": {
   "lastmod": "2026-12-06",
